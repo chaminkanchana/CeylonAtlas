@@ -1,0 +1,6 @@
+{
+  "name": "CeylonAtlas",
+  "description": "Every corner of Sri Lanka, in one place. Explore curated destinations, an interactive 25-district map, hidden gems, travel guides, and custom itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
