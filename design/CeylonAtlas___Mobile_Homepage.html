@@ -1,0 +1,356 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CeylonAtlas — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9d1b26cc38c906e4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-forest-green': '#0B4D3C',
+        'deep-jungle-green': '#07382D',
+        'tropical-emerald': '#16A078',
+        'warm-sand': '#F5F3ED',
+        'soft-white': '#FAFAF8',
+        'sunset-orange': '#FF7849',
+        'dark-charcoal': '#172522',
+        'pure-white': '#FFFFFF',
+        'ocean-blue': '#DCEEF2',
+        'mist-green': '#E4F4EF',
+        'leaf-sage': '#B2EFD8',
+        'muted-slate': '#53615E',
+        'outline-subtle': '#D6E6E1',
+        'light-primary': '#0B4D3C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E4F4EF',
+        'light-on-primary-container': '#07382D',
+        'light-secondary': '#16A078',
+        'light-on-secondary': '#172522',
+        'light-tertiary': '#FF7849',
+        'light-on-tertiary': '#172522',
+        'light-surface': '#FAFAF8',
+        'light-on-surface': '#172522',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#F5F3ED',
+        'light-surface-container-high': '#EAE6DC',
+        'light-on-surface-variant': '#53615E',
+        'light-outline': '#849490',
+        'light-outline-variant': '#D6E6E1',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'gutter-2xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '88px',
+        'page-margin': '16px',
+        'page-margin-desktop': '80px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-italic': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-italic-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-zoom': '500ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased pb-20">
+  <div id="mobile-top" class="min-h-screen flex flex-col">
+
+    <!-- Compact Mobile Header -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-pure-white/95 border-b border-light-outline-variant">
+      <div class="px-gutter-lg h-14 flex items-center justify-between">
+        <a href="#mobile-top" class="flex items-center gap-gutter-xs text-dark-charcoal">
+          <svg class="w-7 h-7 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M18.8 5.2C20.2 6.8 21.8 9.2 22.9 11.7C24.4 15.1 25.1 18.8 24.3 22.6C23.5 26.2 21.2 29.4 18.2 30.8C15.9 31.8 13.7 31.1 12.6 29.1C11.4 27 11.1 24.1 10.6 21.2C10.1 18.1 9.5 15.3 10.6 12.1C11.7 8.9 14.3 5.8 16.5 4.8C17.4 4.4 18.2 4.6 18.8 5.2Z" stroke="#0B4D3C" stroke-width="2" stroke-linejoin="round"></path>
+            <path d="M17.5 11.5C15.3 11.5 13.5 13.3 13.5 15.5C13.5 18.4 17.5 22.5 17.5 22.5C17.5 22.5 21.5 18.4 21.5 15.5C21.5 13.3 19.7 11.5 17.5 11.5Z" fill="#FF7849"></path>
+          </svg>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CeylonAtlas</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" id="open-filter-sheet" aria-label="Open filters" class="inline-flex items-center gap-1 px-gutter-md py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">tune</span>
+            <span>Filters</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Simplified Mobile Hero -->
+    <section class="relative min-h-[460px] mt-14 flex flex-col justify-end overflow-hidden bg-deep-jungle-green text-pure-white">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPEbRT6Ru0Kt3el-FDB2olejtEohAXrYzvm_g5-yqHqYaz5ieV_xz_uK5_CQkbdjOiOHPk481zqoAD8EjCLIZUKbo2TLrk2zaJrYeNi_-_1GzkyfUwnyrTR5Zm0db_BHuqvxK-BI5ppb9AUW7UjQPbqRlavGCnhob8Bux1SMxZk-dYQcVq2NmTQQf-J669lWf9SeIHGssKv8fxj6gXTFMpqKaSO-U0vSQR1zk0fPCkiEaTPeWGGIbh" alt="Sigiriya Rock Fortress surrounded by green forest" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="126246ce3d4a5231===../../images/hero_sigiriya.jpg">
+      <div class="absolute inset-0 bg-gradient-to-t from-dark-charcoal/90 via-dark-charcoal/35 to-dark-charcoal/30"></div>
+
+      <div class="relative z-10 p-gutter-lg flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm uppercase text-leaf-sage">PEARL OF THE INDIAN OCEAN</span>
+        <h1 class="font-headline text-display-xl-mobile text-pure-white text-balance" data-design-text-token="display-xl-mobile">
+          Discover the Beauty of <em class="font-display text-display-italic-mobile italic font-semibold">Sri Lanka.</em>
+        </h1>
+
+        <!-- Compact Search Interface -->
+        <div class="bg-pure-white text-dark-charcoal rounded-lg p-gutter-sm shadow-lg flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-title-md pl-1" aria-hidden="true">search</span>
+          <input type="text" placeholder="Where do you want to go?" class="flex-1 border-0 p-0 bg-transparent font-body text-body-sm text-dark-charcoal placeholder:text-light-on-surface-variant focus:ring-0">
+          <button type="button" class="px-gutter-md py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-sm">Go</button>
+        </div>
+
+        <div class="flex items-center gap-1 text-pure-white/85 font-label text-label-sm">
+          <span class="material-symbols-outlined text-sunset-orange text-body-md" aria-hidden="true">location_on</span>
+          <span>Sigiriya • Matale District</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="flex-1 flex flex-col gap-gutter-2xl py-gutter-xl">
+      <!-- Horizontally Scrollable Categories -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="px-gutter-lg">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">What are you looking for?</h2>
+        </div>
+        <div class="flex gap-gutter-sm overflow-x-auto no-scrollbar px-gutter-lg">
+          <button type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">Beaches</button>
+          <button type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">Mountains</button>
+          <button type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">Waterfalls</button>
+          <button type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">Wildlife</button>
+          <button type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">Heritage</button>
+          <button type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">Hiking</button>
+          <button type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">Hidden Gems</button>
+        </div>
+      </section>
+
+      <!-- Two-Column Destination Cards -->
+      <section id="mobile-explore" class="px-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-end justify-between">
+          <div>
+            <span class="font-label text-label-sm uppercase text-light-primary">POPULAR PLACES</span>
+            <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Places everyone is exploring</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <article class="bg-light-surface-container-low rounded-lg border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+            <div class="relative aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDZtpGughqdaPd-mAi0oNw9hhpLwBjPIDNc807B-PeU8a2bYjX1bjhQVKrR6DsBdlMGjOuRbHo3DjdfbW00ou9HB83sPyboyUkwGI0BHQZ7nwziU5l_PP0F99Fnioc_ByNR-NESLRq_qdBZH7sP59BueXNWtprel4k4qWCtiP357gKtgVn1IgcUikJ6aASPT3G2Y7hOcrpu7iQS7HxPrS0wR27x_lZdF-3FaQ5iaK2VYGQoI8iKL0Hc9hw" alt="Nine Arches Bridge" class="w-full h-full object-cover" data-stitch-original-src="14712400864631bd===../../images/dest_nine_arches.jpg"></div>
+            <div class="p-gutter-sm flex flex-col gap-1 flex-1 justify-between">
+              <div>
+                <h3 class="font-headline text-label-lg text-light-on-surface">Nine Arches</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">Ella, Badulla</p>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface flex items-center gap-1 tabular-nums">
+                <span class="material-symbols-outlined text-body-sm text-sunset-orange" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>4.9
+              </span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low rounded-lg border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+            <div class="relative aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCPEbRT6Ru0Kt3el-FDB2olejtEohAXrYzvm_g5-yqHqYaz5ieV_xz_uK5_CQkbdjOiOHPk481zqoAD8EjCLIZUKbo2TLrk2zaJrYeNi_-_1GzkyfUwnyrTR5Zm0db_BHuqvxK-BI5ppb9AUW7UjQPbqRlavGCnhob8Bux1SMxZk-dYQcVq2NmTQQf-J669lWf9SeIHGssKv8fxj6gXTFMpqKaSO-U0vSQR1zk0fPCkiEaTPeWGGIbh" alt="Sigiriya Rock Fortress" class="w-full h-full object-cover" data-stitch-original-src="126246ce3d4a5231===../../images/hero_sigiriya.jpg"></div>
+            <div class="p-gutter-sm flex flex-col gap-1 flex-1 justify-between">
+              <div>
+                <h3 class="font-headline text-label-lg text-light-on-surface">Sigiriya Rock</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">Matale</p>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface flex items-center gap-1 tabular-nums">
+                <span class="material-symbols-outlined text-body-sm text-sunset-orange" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>4.9
+              </span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low rounded-lg border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+            <div class="relative aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDIBNXi30qRs3qvDQEJLZ-LWkMLegNad93mhIaBeWNl_zRj-VfI3TJ3hTox7sJYBh_EQIK1vz_zLcXrjZ6-WqRvyUWFHf_ey01-Erts2OKOOEm1X2pWlTKlVuxMUYVDd0g0M8532l8GGSnU5DttBmiZ1Glmt9pvVDjdFPp-M89lWqtUdlu4ZmiYePTy_x6tWSocs1hz-u_E_2Hd1xCWDTdqB2CalPyi8aoMjxELnuEqoEhyf3jOCzAWkNYy2GClJw" alt="Coconut Tree Hill" class="w-full h-full object-cover" data-stitch-original-src="7bac911c0df90e03===../../images/dest_mirissa_coconut.jpg"></div>
+            <div class="p-gutter-sm flex flex-col gap-1 flex-1 justify-between">
+              <div>
+                <h3 class="font-headline text-label-lg text-light-on-surface">Coconut Hill</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">Mirissa</p>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface flex items-center gap-1 tabular-nums">
+                <span class="material-symbols-outlined text-body-sm text-sunset-orange" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>4.8
+              </span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-low rounded-lg border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+            <div class="relative aspect-[4/3]"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBbxFlNdUTmjadc8fXJdCXOUnhaOuxXDB-46WQglegY1tel73Fd1kk351rKeL8oq6VuPnLRm4nzoKQYXRkLRp5ZJf-ZvSwtCsD_6t8LVizZlauhqF38FfscMLDF0FjsVBiVYRZUk1GWKM_0A5K-Zpf1UxP7ELjmFszoQ3E42eiPKI7ppjpWHodB25dagnRqtueOHnzdN82O3qQEZN9dORTwcKkX-ksHeWQ6aQdno_IWUZnBvYUE1hd7AQ" alt="Galle Dutch Fort" class="w-full h-full object-cover" data-stitch-original-src="4b029f73ddf74768===../../images/dest_galle_fort.jpg"></div>
+            <div class="p-gutter-sm flex flex-col gap-1 flex-1 justify-between">
+              <div>
+                <h3 class="font-headline text-label-lg text-light-on-surface">Galle Fort</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant">Galle</p>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface flex items-center gap-1 tabular-nums">
+                <span class="material-symbols-outlined text-body-sm text-sunset-orange" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>4.9
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile Interactive Map Teaser -->
+      <section id="mobile-map" class="px-gutter-lg">
+        <div class="rounded-xl bg-warm-sand border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">One island. Endless discoveries.</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Tap any of Sri Lanka&#39;s 25 districts to discover nearby waterfalls, beaches, and heritage sites.</p>
+          <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">map</span>
+            <span>Open District Map</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Hidden Gems Horizontal Scroll -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="px-gutter-lg">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Beyond the usual.</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Uncover Sri Lanka&#39;s lesser-known treasures.</p>
+        </div>
+        <div class="flex gap-gutter-md overflow-x-auto no-scrollbar px-gutter-lg">
+          <div class="shrink-0 w-60 relative rounded-lg overflow-hidden aspect-[4/3] flex items-end p-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxrblTG_q5MUw2_qr4WDZgqzc6XTZCFdwPFtziQcMtQ85TURtLeHB_6oQGyeRCPM_VreHEK4_OQ0gUzt68buTgI5QC0GFOklo94pjS4rR4MQN_oSzzIomlA1RqBcsdvSQ3e4SFsXUQ_FF3DE9e2-cDvMYMOtsxVfysJhWndIfbJUmXuT_-gGcc385bY_-DozPd37MqWYSH2DmnLO7aruALPbI_K-83OZungUsP9aiFnH63hE2GAWYmkvsg" alt="Chariot Path" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="43aae4192f2e016f===../../images/gem_chariot_path.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-charcoal/85 to-transparent"></div>
+            <span class="relative z-10 font-headline text-title-md text-pure-white">Chariot Path</span>
+          </div>
+          <div class="shrink-0 w-60 relative rounded-lg overflow-hidden aspect-[4/3] flex items-end p-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCLiifJSrm2AmY23E9qMR6t_exEJa9yukEf59RUOD0WcDxQ86RkaurHWzh6pE62bLKstOg5KUK_aj02k0qC5tpXT21PCMsTgAcDHuQrqD0QeRHnYFvfXOmct66Kkl7a34yTgpU8GFL4edQLw7tx4RyVa-hySoM91_GGqGVWQ7QZoytVszIepXRNqPxKAisgl4XnaaV7WzdDOR_ULCiZq5abQjSClNXDa81y9MWQiIGcFOf-YPXL6kjtgypkXAo" alt="Mandaram Nuwara" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="8a925a6753fc3c87===../../images/gem_mandaram_nuwara.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-charcoal/85 to-transparent"></div>
+            <span class="relative z-10 font-headline text-title-md text-pure-white">Mandaram Nuwara</span>
+          </div>
+          <div class="shrink-0 w-60 relative rounded-lg overflow-hidden aspect-[4/3] flex items-end p-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvn__T4w_G3z_HWfbawQPLTrpgxmhJIcySXlA8a1hEmcNNY5pqXdabxp8yCh-j4CTZBlYql9Eibzrv5eq8R9052oWSjoRFDlR6cfES4fiU3LqDYb1Y2PELQxgWUDg5b_8Oy_Tp8h1B8cB79lQZ3s_4Zhc5QUpA2FIXb49q_0WY4bkb1a0x4KlN6qPL0zESLl8kdt5aMBEcgtVZFw29gHiFYJMuYXKpj43ZbGNTns3c0rmjJMZmu3Q" alt="Riverston" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="8a29b168410d22bc===../../images/gem_riverston.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-charcoal/85 to-transparent"></div>
+            <span class="relative z-10 font-headline text-title-md text-pure-white">Riverston</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile Trip Planner Banner -->
+      <section class="px-gutter-lg">
+        <div class="relative rounded-xl overflow-hidden p-gutter-lg min-h-[220px] flex flex-col justify-end text-pure-white">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjnwMjfkPrjwZbHp4AaIkJ5ODLBii1wuq3DTB7IVK-oIc5PACO4N6yYnba7atakIYRa5VJtYze9KakQ-EEFYJ6205IHTKoxaKiqq_heGOahiHxZ-oxluYnaqgGMI3Wt8mi1iWOVmewWv0bCdVrnC-sRXIkEAkMmUPT1gPj3iwSXaZggETIE-JQKZ4MnwzltIJ4Ste3VIojC3T6x9sGez-6E4c81izkohr68KRnp9-4R6vu2JXGE58G5w" alt="Sri Lankan tea train" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="0f645ce487c1f839===../../images/trip_tea_train.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-jungle-green/95 via-deep-jungle-green/60 to-transparent"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-sm text-pure-white">Your journey, your way.</h2>
+            <p class="font-body text-body-sm text-pure-white/85">Build your custom Sri Lankan itinerary in minutes.</p>
+            <button type="button" class="self-start px-gutter-lg py-2.5 rounded-full bg-pure-white text-dark-charcoal font-label text-label-md">Plan My Trip</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Filter Bottom Sheet (Hidden by default, opens on tap) -->
+    <div id="mobile-filter-sheet" hidden class="fixed inset-0 z-50 bg-dark-charcoal/50 flex items-end">
+      <div class="w-full bg-pure-white rounded-t-xl p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-sm text-light-on-surface">Filter destinations</h3>
+          <button type="button" id="close-filter-sheet" aria-label="Close filters" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md">Province</span>
+            <select class="rounded-md border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md">
+              <option>All 9 Provinces</option>
+              <option>Central Province</option>
+              <option>Southern Province</option>
+              <option>Uva Province</option>
+            </select>
+          </label>
+          <button type="button" id="apply-filter-sheet" class="w-full py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Apply Filters</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Mobile Bottom Navigation -->
+    <nav aria-label="Mobile navigation" class="fixed bottom-0 inset-x-0 z-40 bg-pure-white border-t border-light-outline-variant h-16 px-gutter-md grid grid-cols-5 items-center">
+      <a href="#mobile-top" class="flex flex-col items-center justify-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="#mobile-explore" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm">Explore</span>
+      </a>
+      <a href="#mobile-map" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">map</span>
+        <span class="font-label text-label-sm">Map</span>
+      </a>
+      <a href="#mobile-explore" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+        <span class="font-label text-label-sm">Saved</span>
+      </a>
+      <a href="#mobile-top" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    const sheet = document.getElementById('mobile-filter-sheet');
+    document.getElementById('open-filter-sheet').addEventListener('click', () => sheet.removeAttribute('hidden'));
+    document.getElementById('close-filter-sheet').addEventListener('click', () => sheet.setAttribute('hidden', ''));
+    document.getElementById('apply-filter-sheet').addEventListener('click', () => sheet.setAttribute('hidden', ''));
+  </script>
+
+
+</body></html>

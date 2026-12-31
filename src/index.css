@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  /* CeylonAtlas Brand & Surface Tokens */
+  --color-primary-forest-green: #0B4D3C;
+  --color-deep-jungle-green: #07382D;
+  --color-tropical-emerald: #16A078;
+  --color-warm-sand: #F5F3ED;
+  --color-soft-white: #FAFAF8;
+  --color-sunset-orange: #FF7849;
+  --color-dark-charcoal: #172522;
+  --color-pure-white: #FFFFFF;
+  --color-ocean-blue: #DCEEF2;
+  --color-mist-green: #E4F4EF;
+  --color-leaf-sage: #B2EFD8;
+  --color-muted-slate: #53615E;
+  --color-outline-subtle: #D6E6E1;
+
+  --color-light-primary: #0B4D3C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E4F4EF;
+  --color-light-on-primary-container: #07382D;
+  --color-light-secondary: #16A078;
+  --color-light-on-secondary: #172522;
+  --color-light-tertiary: #FF7849;
+  --color-light-on-tertiary: #172522;
+  --color-light-surface: #FAFAF8;
+  --color-light-on-surface: #172522;
+  --color-light-surface-container-low: #FFFFFF;
+  --color-light-surface-container: #F5F3ED;
+  --color-light-surface-container-high: #EAE6DC;
+  --color-light-on-surface-variant: #53615E;
+  --color-light-outline: #849490;
+  --color-light-outline-variant: #D6E6E1;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-label: "Inter", system-ui, sans-serif;
+
+  /* Spacing & Easing */
+  --ease-state-change: ease-out;
+  --ease-card-zoom: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background-color: var(--color-light-surface);
+  color: var(--color-light-on-surface);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
